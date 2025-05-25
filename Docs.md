@@ -20,7 +20,6 @@ ReeSaber is a Python library that provides a clean, object-oriented interface fo
 - Create custom sabers with various visual effects
 - Define color mappings and transitions
 - Configure drivers to respond to gameplay mechanics
-- Generate pixel-art sabers from images
 - Export configurations to compatible JSON files
 
 The library uses Pydantic models for strict type checking and validation, ensuring configurations are always valid before export.
@@ -40,8 +39,8 @@ The library uses Pydantic models for strict type checking and validation, ensuri
 pip install reesaber
 
 # From source
-git clone https://github.com/yourusername/reesaber.git
-cd reesaber
+git clone https://github.com/CodeSoftGit/reesaber-py.git
+cd reesaber-py
 pip install -e .
 ```
 
